@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T16:20:54.870Z",
+  "last_updated": "2026-11-28T15:14:55.945Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 89,
@@ -1730,7 +1730,7 @@
       "closedAt": null,
       "body": "The fast path for wc -m and wc -cm can count invalid or incomplete UTF-8 sequences as characters. This adds validation in UTF-8 locales and handles characters split across reads.\nIt also skips complete ASCII blocks before validation to avoid scanning those bytes again. Regression tests cover malform",
       "labels": [],
-      "commentCount": 6
+      "commentCount": 7
     },
     {
       "id": "PR_kwDODS0WD88AAAABG5FiBA",
