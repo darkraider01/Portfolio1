@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T15:16:31.688Z",
+  "last_updated": "2026-11-30T18:42:35.713Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 89,
@@ -907,12 +907,13 @@
       "createdAt": "2026-10-24T16:07:20Z",
       "mergedAt": "2026-11-13T16:18:01Z",
       "closedAt": "2026-11-13T16:18:01Z",
-      "body": "View all comments\n\nFixes #164765.\nEarlyOtherwiseBranch can hoist a read onto a path where its operand is uninitialized, causing a miscompilation.\nWhen the parent’s otherwise branch is reachable, this restricts scalar hoisting to unchanged function arguments and their struct/tuple fields. It reuses V",
+      "body": "View all comments\n\n\nView all comments\n\nFixes #164765.\nEarlyOtherwiseBranch can hoist a read onto a path where its operand is uninitialized, causing a miscompilation.\nWhen the parent’s otherwise branch is reachable, this restricts scalar hoisting to unchanged function arguments and their struct/tuple",
       "labels": [
+        "beta-nominated",
         "T-compiler",
         "S-waiting-on-bors"
       ],
-      "commentCount": 18
+      "commentCount": 20
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABKZyIZw",
@@ -1107,9 +1108,9 @@
         "C-bug",
         "A-tokio",
         "M-time",
-        "S-waiting-on-review"
+        "S-waiting-on-author"
       ],
-      "commentCount": 4
+      "commentCount": 5
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABJ8htvw",
@@ -1236,19 +1237,18 @@
       "title": "time: avoid fractional deadline oversleep",
       "repo": "tokio-rs/tokio",
       "url": "https://github.com/tokio-rs/tokio/pull/8679",
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-10-20T04:09:21Z",
-      "mergedAt": null,
-      "closedAt": null,
+      "mergedAt": "2026-11-30T14:38:36Z",
+      "closedAt": "2026-11-30T14:38:36Z",
       "body": "Flooring current time adds a fractional millisecond to park duration, so a 17 ms tick reached from 0.9 ms completes at 17.9 ms in paused time.\nSubtract precise elapsed duration in both timer schedulers while keeping upward deadline rounding and expired waits.\nVerify paused-clock cases with and witho",
       "labels": [
         "C-bug",
         "A-tokio",
         "M-time",
-        "S-waiting-on-review",
         "R-loom-time-driver"
       ],
-      "commentCount": 3
+      "commentCount": 4
     },
     {
       "id": "PR_kwDODS0WD88AAAABJctEKA",
@@ -1730,7 +1730,7 @@
       "closedAt": null,
       "body": "The fast path for wc -m and wc -cm can count invalid or incomplete UTF-8 sequences as characters. This adds validation in UTF-8 locales and handles characters split across reads.\nIt also skips complete ASCII blocks before validation to avoid scanning those bytes again. Regression tests cover malform",
       "labels": [],
-      "commentCount": 7
+      "commentCount": 9
     },
     {
       "id": "PR_kwDODS0WD88AAAABG5FiBA",
