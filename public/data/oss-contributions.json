@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-02T01:37:40.004Z",
+  "last_updated": "2026-12-03T06:35:28.377Z",
   "username": "darkraider01",
   "summary": {
-    "mergedPRs": 89,
-    "openPRs": 20,
+    "mergedPRs": 90,
+    "openPRs": 19,
     "issuesCreated": 40,
     "issuesAssigned": 23,
     "reviewsGiven": 72
@@ -909,11 +909,11 @@
       "closedAt": "2026-11-13T16:18:01Z",
       "body": "View all comments\n\n\nView all comments\n\nFixes #164765.\nEarlyOtherwiseBranch can hoist a read onto a path where its operand is uninitialized, causing a miscompilation.\nWhen the parent’s otherwise branch is reachable, this restricts scalar hoisting to unchanged function arguments and their struct/tuple",
       "labels": [
-        "beta-nominated",
+        "beta-accepted",
         "T-compiler",
         "S-waiting-on-bors"
       ],
-      "commentCount": 20
+      "commentCount": 21
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABKZyIZw",
@@ -1103,14 +1103,15 @@
       "createdAt": "2026-10-22T08:16:41Z",
       "mergedAt": null,
       "closedAt": null,
-      "body": "Summary\nWhile a spawn_blocking task inhibits auto-advance, the driver parks for the timer's remaining time in real time. time::advance() changes the clock without waking it, so the timer fires only when that real timeout expires. Thus, wake the driver after advance() and resume() through unpark_time",
+      "body": "Summary\nWhile a spawn_blocking task inhibits auto-advance, the driver parks for the timer's remaining time in real time. time::advance() changes the clock without waking it, so the timer fires only when that real timeout expires. Thus, wake the driver after every manual clock change through unpark_t",
       "labels": [
         "C-bug",
         "A-tokio",
         "M-time",
-        "S-waiting-on-author"
+        "S-waiting-on-review",
+        "R-loom-time-driver"
       ],
-      "commentCount": 5
+      "commentCount": 6
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABJ8htvw",
@@ -1248,7 +1249,7 @@
         "M-time",
         "R-loom-time-driver"
       ],
-      "commentCount": 4
+      "commentCount": 3
     },
     {
       "id": "PR_kwDODS0WD88AAAABJctEKA",
@@ -2507,15 +2508,15 @@
     },
     {
       "id": "PR_kwDOGj8GuM8AAAABEHKYiA",
-      "category": "openPRs",
+      "category": "mergedPRs",
       "type": "pr",
       "title": "fix: fix dev builds and doc tests on Windows",
       "repo": "tokio-rs/tokio-metrics",
       "url": "https://github.com/tokio-rs/tokio-metrics/pull/138",
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-09-18T16:46:14Z",
-      "mergedAt": null,
-      "closedAt": null,
+      "mergedAt": "2026-12-02T16:36:27Z",
+      "closedAt": "2026-12-02T16:36:27Z",
       "body": "Running cargo test --all-features currently fails on Windows because metrics-exporter-prometheus pulls in Unix domain socket dependencies that Tokio doesn't support on Windows, and 5 doc tests try to compile UDS code as well.\nThis PR:\n\nMoves metrics-exporter-prometheus under target.'cfg(unix)'.dev-d",
       "labels": [],
       "commentCount": 0
