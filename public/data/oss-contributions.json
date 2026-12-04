@@ -1,14 +1,35 @@
 {
-  "last_updated": "2026-12-03T06:35:28.377Z",
+  "last_updated": "2026-12-04T14:30:05.506Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 90,
     "openPRs": 19,
     "issuesCreated": 40,
     "issuesAssigned": 23,
-    "reviewsGiven": 72
+    "reviewsGiven": 73
   },
   "items": [
+    {
+      "id": "PR_kwDOBAsbdc8AAAABUGTCKA",
+      "category": "reviewsGiven",
+      "type": "pr",
+      "title": "process: reap children with kqueue on macOS",
+      "repo": "tokio-rs/tokio",
+      "url": "https://github.com/tokio-rs/tokio/pull/8878",
+      "state": "OPEN",
+      "createdAt": "2026-12-04T09:17:39Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "body": "Fixes #8875\nMotivation\nOn macOS, tokio::process::Child::wait() hangs forever when the child was spawned from a thread whose signal mask blocks SIGCHLD. libdispatch/GCD workqueue threads, XPC services and Swift Concurrency threads do this, and the mask is inherited by the runtime threads and by posix",
+      "labels": [
+        "C-bug",
+        "A-tokio",
+        "M-process",
+        "I-hang",
+        "S-waiting-on-review"
+      ],
+      "commentCount": 0
+    },
     {
       "id": "PR_kwDOBAsbdc8AAAABSVKFXA",
       "category": "reviewsGiven",
