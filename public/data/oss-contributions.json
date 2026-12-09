@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-08T17:51:59.164Z",
+  "last_updated": "2026-12-09T20:13:42.339Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 90,
     "openPRs": 19,
     "issuesCreated": 40,
     "issuesAssigned": 23,
-    "reviewsGiven": 73
+    "reviewsGiven": 77
   },
   "items": [
     {
@@ -322,8 +322,10 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Changes\nOn wasm64 the code falls back to SystemTime::now(), which panics in the browser with \"time not implemented on this platform\". It now uses the browser clock on every wasm target, and the js-sys dependency follows.\nwasm32 and native builds behave exactly as before.\nTesting\nwasm64 is a tier 3 t",
-      "labels": [],
-      "commentCount": 6
+      "labels": [
+        "Stale"
+      ],
+      "commentCount": 8
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABN4QkXw",
@@ -404,8 +406,10 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Related to #3838. The base includes #3774.\nRecording spans currently clone separate scope and provider Arcs. This change puts the scope and provider in a single Arc<SdkTracerInner>, so recording spans update one reference count when they are created and dropped.\nNon-recording spans use a detached sc",
-      "labels": [],
-      "commentCount": 2
+      "labels": [
+        "Stale"
+      ],
+      "commentCount": 3
     },
     {
       "id": "PR_kwDOAr8sRM8AAAABNgMvyA",
@@ -977,6 +981,26 @@
       "commentCount": 4
     },
     {
+      "id": "PR_kwDOBAsbdc8AAAABKQh-mQ",
+      "category": "reviewsGiven",
+      "type": "pr",
+      "title": "io: add `CopyToBytes::get_pin_mut` and `SinkWriter::get_pin_mut`",
+      "repo": "tokio-rs/tokio",
+      "url": "https://github.com/tokio-rs/tokio/pull/8707",
+      "state": "MERGED",
+      "createdAt": "2026-10-23T13:21:05Z",
+      "mergedAt": "2026-10-26T08:37:57Z",
+      "closedAt": "2026-10-26T08:37:57Z",
+      "body": "What\nAdd get_pin_mut() to SinkWriter and CopyToBytes.\nWhy\nCallers cannot use get_mut() through a pinned adapter when its inner sink is !Unpin.\nImplementation\nProject the pinned inner sink and add a type-checking test using PhantomPinned.",
+      "labels": [
+        "C-enhancement",
+        "A-tokio-util",
+        "M-io",
+        "R-loom-util"
+      ],
+      "commentCount": 0
+    },
+    {
       "id": "PR_kwDOBAsbdc8AAAABKQgZGA",
       "category": "reviewsGiven",
       "type": "pr",
@@ -1171,6 +1195,48 @@
       "commentCount": 3
     },
     {
+      "id": "PR_kwDOBAsbdc8AAAABJ23G_g",
+      "category": "reviewsGiven",
+      "type": "pr",
+      "title": "codec: defer default Framed buffer allocations",
+      "repo": "tokio-rs/tokio",
+      "url": "https://github.com/tokio-rs/tokio/pull/8691",
+      "state": "CLOSED",
+      "createdAt": "2026-10-21T18:32:06Z",
+      "mergedAt": null,
+      "closedAt": "2026-10-22T07:36:08Z",
+      "body": "What\nDefer default framing-buffer allocations until first use.\nWhy\nAn idle Framed currently allocates an 8 KiB read buffer and an 8 KiB write buffer on construction.\nImplementation\nInitialize default buffers without allocations, then reserve the existing 8 KiB capacity on the first read or encode.\nP",
+      "labels": [
+        "C-enhancement",
+        "A-tokio-util",
+        "T-performance",
+        "M-codec",
+        "R-loom-util"
+      ],
+      "commentCount": 1
+    },
+    {
+      "id": "PR_kwDOBAsbdc8AAAABJ2tzVQ",
+      "category": "reviewsGiven",
+      "type": "pr",
+      "title": "docs(codec): clarify read buffer mutation requirements",
+      "repo": "tokio-rs/tokio",
+      "url": "https://github.com/tokio-rs/tokio/pull/8690",
+      "state": "MERGED",
+      "createdAt": "2026-10-21T18:20:06Z",
+      "mergedAt": "2026-11-08T17:58:41Z",
+      "closedAt": "2026-11-08T17:58:41Z",
+      "body": "What\nDocument that Framed::read_buffer_mut() and FramedRead::read_buffer_mut() should only be used to append data.\nWhy\nDecoders may cache scan offsets. Removing or changing buffered bytes can cause missed frame boundaries or panics.\nImplementation\nAdd a warning to both methods' docs. No decoder beha",
+      "labels": [
+        "T-docs",
+        "A-tokio-util",
+        "C-maintenance",
+        "M-codec",
+        "R-loom-util"
+      ],
+      "commentCount": 4
+    },
+    {
       "id": "PR_kwDOBAsbdc8AAAABJyrb3g",
       "category": "reviewsGiven",
       "type": "pr",
@@ -1251,6 +1317,25 @@
         "M-sdk"
       ],
       "commentCount": 1
+    },
+    {
+      "id": "PR_kwDOBAsbdc8AAAABJhHMyA",
+      "category": "reviewsGiven",
+      "type": "pr",
+      "title": "util: implement FusedStream for Either",
+      "repo": "tokio-rs/tokio",
+      "url": "https://github.com/tokio-rs/tokio/pull/8681",
+      "state": "MERGED",
+      "createdAt": "2026-10-20T09:18:11Z",
+      "mergedAt": "2026-10-21T08:33:33Z",
+      "closedAt": "2026-10-21T08:33:33Z",
+      "body": "What\nImplement FusedStream for tokio_util::either::Either.\nWhy\nEither already implements Stream, but users cannot check when it is terminated.\nImplementation\nForward is_terminated to the active variant. Add coverage for both Left and Right.",
+      "labels": [
+        "C-enhancement",
+        "A-tokio-util",
+        "R-loom-util"
+      ],
+      "commentCount": 0
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABJeciDg",
