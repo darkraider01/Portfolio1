@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-09T20:13:42.339Z",
+  "last_updated": "2026-12-10T22:09:02.446Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 90,
-    "openPRs": 19,
+    "openPRs": 18,
     "issuesCreated": 40,
     "issuesAssigned": 23,
     "reviewsGiven": 77
@@ -322,9 +322,7 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Changes\nOn wasm64 the code falls back to SystemTime::now(), which panics in the browser with \"time not implemented on this platform\". It now uses the browser clock on every wasm target, and the js-sys dependency follows.\nwasm32 and native builds behave exactly as before.\nTesting\nwasm64 is a tier 3 t",
-      "labels": [
-        "Stale"
-      ],
+      "labels": [],
       "commentCount": 8
     },
     {
@@ -1113,8 +1111,10 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Calling force_flush() or shutdown() inside a spawned Tokio task can hang when no worker is available to run the processor.\nThis documents how to use spawn_blocking for these calls and adds a single-worker test verifying that flush and shutdown export the queued spans.",
-      "labels": [],
-      "commentCount": 7
+      "labels": [
+        "Stale"
+      ],
+      "commentCount": 8
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABJ-T0rg",
@@ -1148,12 +1148,12 @@
       "createdAt": "2026-10-22T08:16:41Z",
       "mergedAt": null,
       "closedAt": null,
-      "body": "Summary\nWhile a spawn_blocking task inhibits auto-advance, the driver parks for the timer's remaining time in real time. time::advance() changes the clock without waking it, so the timer fires only when that real timeout expires. Thus, wake the driver after every manual clock change through unpark_t",
+      "body": "Summary\nWhile a spawn_blocking task inhibits auto-advance, the driver parks for the timer's remaining time in real time. time::advance() changes the clock without waking it, so the timer fires only when that real timeout expires. Thus, wake the driver after advance() and pause() through unpark_timer",
       "labels": [
         "C-bug",
         "A-tokio",
         "M-time",
-        "S-waiting-on-author",
+        "S-waiting-on-review",
         "R-loom-time-driver"
       ],
       "commentCount": 6
@@ -2297,23 +2297,6 @@
       "body": "What this fixes\nThe logrus instrumentation tracks which loggers already have the trace hook attached using two maps, hookInitMap and fieldInitMap, keyed by the *logrus.Logger pointer. Two problems come from that:\n\nThe map entry, and the logger it points to, never get removed. An app that creates sho",
       "labels": [
         "scope:fix"
-      ],
-      "commentCount": 5
-    },
-    {
-      "id": "PR_kwDOKrbwrc8AAAABE_8sNA",
-      "category": "openPRs",
-      "type": "pr",
-      "title": "feat(config): add declarative metrics configuration support",
-      "repo": "open-telemetry/opentelemetry-rust-contrib",
-      "url": "https://github.com/open-telemetry/opentelemetry-rust-contrib/pull/811",
-      "state": "OPEN",
-      "createdAt": "2026-09-24T19:58:39Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "body": "Summary\nAdds the first supported subset of OpenTelemetry declarative metrics configuration, targeting schema v1.2.0. YAML can configure resource attributes, periodic readers, the built-in console exporter, and registered custom exporters. This work is part of #809.\nThe crate is unreleased. Configura",
-      "labels": [
-        "Stale"
       ],
       "commentCount": 5
     },
