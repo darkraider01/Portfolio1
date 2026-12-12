@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T23:00:30.105Z",
+  "last_updated": "2026-12-12T21:46:29.804Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 90,
@@ -217,7 +217,7 @@
         "M-coop",
         "R-loom-time-driver"
       ],
-      "commentCount": 1
+      "commentCount": 2
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABOljnPQ",
@@ -1925,9 +1925,10 @@
       "closedAt": null,
       "body": "This follows up on #3774.\nSpanRef::is_recording() currently takes a lock even when the span was non-recording when it entered the context. This caches the initial recording state so those checks can return early without acquiring the mutex.\nSpans that started out recording still check their current ",
       "labels": [
-        "performance"
+        "performance",
+        "Stale"
       ],
-      "commentCount": 7
+      "commentCount": 8
     },
     {
       "id": "PR_kwDODS0WD88AAAABGj0L-g",
@@ -2637,8 +2638,10 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Part of #3127\nChanges\nAdds an explicit helper function in opentelemetry-sdk to configure the process-global text map propagator from the OTEL_PROPAGATORS environment variable:\nopentelemetry_sdk::propagation::set_global_text_map_propagator_from_env()\nKey details:\n\nRespects the OpenTelemetry specifica",
-      "labels": [],
-      "commentCount": 6
+      "labels": [
+        "Stale"
+      ],
+      "commentCount": 7
     },
     {
       "id": "PR_kwDOCdoc188AAAABD1rHHA",
