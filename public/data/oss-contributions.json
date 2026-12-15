@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T21:03:50.386Z",
+  "last_updated": "2026-12-15T00:57:04.504Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 90,
@@ -199,7 +199,7 @@
       "id": "PR_kwDOBAsbdc8AAAABOqbR7g",
       "category": "reviewsGiven",
       "type": "pr",
-      "title": "io: consume budget when `async_io` retries after `WouldBlock`",
+      "title": "io: clear closed readiness on WouldBlock instead of consuming coop budget",
       "repo": "tokio-rs/tokio",
       "url": "https://github.com/tokio-rs/tokio/pull/8782",
       "state": "OPEN",
@@ -214,10 +214,9 @@
         "M-runtime",
         "I-hang",
         "S-waiting-on-author",
-        "M-coop",
         "R-loom-time-driver"
       ],
-      "commentCount": 3
+      "commentCount": 5
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABOljnPQ",
@@ -3168,7 +3167,8 @@
       "body": "Is your feature request related to a problem? Please describe.\nRight now the only way to see what otelc will inject into a file is to run a real build and dig through the toolexec temp/build output afterward. There's no way to check upfront whether a given file will be instrumented, or what would ac",
       "labels": [
         "scope:feat",
-        "effort:high"
+        "effort:high",
+        "feature-parity"
       ],
       "commentCount": 6
     },
@@ -3839,15 +3839,17 @@
       "title": "bug(tool/internal/instrument): generic receiver constraint recovery doesn't search other files of the same package, falls back to `any`",
       "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
       "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1171",
-      "state": "CLOSED",
+      "state": "OPEN",
       "createdAt": "2026-08-19T18:23:30Z",
       "mergedAt": null,
-      "closedAt": "2026-08-26T05:48:20Z",
+      "closedAt": null,
       "body": "Note: this is a known, self-flagged gap, not a new discovery. PR #1122 (fixes #1121) explicitly documented it in a \"Known limitation\" section and referenced \"the linked issue\" for the follow-up — but no such issue was ever filed, as far as I can find (searched findGenericTypeDecl, \"cross-file\", \"dif",
       "labels": [
-        "bug"
+        "bug",
+        "available",
+        "feature-parity"
       ],
-      "commentCount": 7
+      "commentCount": 8
     },
     {
       "id": "I_kwDONpzSS88AAAABNbJuBg",
@@ -3856,15 +3858,17 @@
       "title": "bug(tool/internal/instrument): generic receiver constraint recovery doesn't search other files of the same package, falls back to `any`",
       "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
       "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1171",
-      "state": "CLOSED",
+      "state": "OPEN",
       "createdAt": "2026-08-19T18:23:30Z",
       "mergedAt": null,
-      "closedAt": "2026-08-26T05:48:20Z",
+      "closedAt": null,
       "body": "Note: this is a known, self-flagged gap, not a new discovery. PR #1122 (fixes #1121) explicitly documented it in a \"Known limitation\" section and referenced \"the linked issue\" for the follow-up — but no such issue was ever filed, as far as I can find (searched findGenericTypeDecl, \"cross-file\", \"dif",
       "labels": [
-        "bug"
+        "bug",
+        "available",
+        "feature-parity"
       ],
-      "commentCount": 7
+      "commentCount": 8
     },
     {
       "id": "PR_kwDONpzSS88AAAABAOqhKw",
