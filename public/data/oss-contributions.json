@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T02:01:18.891Z",
+  "last_updated": "2026-12-16T16:51:13.596Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 90,
@@ -286,8 +286,10 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Fixes #1285\nChanges\nOTLP's generated tonic clients support message size limits, but exporter users cannot configure them. Add with_max_encoding_message_size and with_max_decoding_message_size to WithTonicConfig for trace, metric, and log exporters, including exporters built with a custom channel.\nBo",
-      "labels": [],
-      "commentCount": 2
+      "labels": [
+        "Stale"
+      ],
+      "commentCount": 3
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABN-8cpA",
@@ -406,7 +408,7 @@
       "labels": [
         "Stale"
       ],
-      "commentCount": 3
+      "commentCount": 4
     },
     {
       "id": "PR_kwDOAr8sRM8AAAABNgMvyA",
@@ -1115,7 +1117,7 @@
       "labels": [
         "Stale"
       ],
-      "commentCount": 8
+      "commentCount": 9
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABJ-T0rg",
@@ -1929,7 +1931,7 @@
         "performance",
         "Stale"
       ],
-      "commentCount": 8
+      "commentCount": 9
     },
     {
       "id": "PR_kwDODS0WD88AAAABGj0L-g",
