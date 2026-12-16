@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T00:57:04.504Z",
+  "last_updated": "2026-12-16T02:01:18.891Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 90,
@@ -88,7 +88,7 @@
         "S-waiting-on-review",
         "R-loom-sync"
       ],
-      "commentCount": 2
+      "commentCount": 3
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABP9GGBw",
@@ -457,8 +457,10 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Fixes #2819\nChanges\nAdds a valuable feature to opentelemetry-appender-tracing. With it enabled (and --cfg tracing_unstable), fields recorded via valuable end up as proper Map/ListAny attributes instead of a Debug string. Works for event fields and span attributes.\n#[derive(Valuable)]\nstruct User { i",
-      "labels": [],
-      "commentCount": 8
+      "labels": [
+        "Stale"
+      ],
+      "commentCount": 10
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABMGXp1w",
@@ -1661,7 +1663,7 @@
       "closedAt": null,
       "body": "get_ctype_encoding() assumes locale names include an encoding suffix, so installed names such as en_IN are reported as ASCII. Resolve bare names using native locale data, share the environment lookup, and query nl_langinfo_l without switching the thread locale.\nSplit from #15139 as requested in revi",
       "labels": [],
-      "commentCount": 0
+      "commentCount": 1
     },
     {
       "id": "I_kwDOALTHTM8AAAABVyjzlQ",
