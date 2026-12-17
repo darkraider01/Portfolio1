@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-16T16:51:13.596Z",
+  "last_updated": "2026-12-17T12:37:26.295Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 90,
     "openPRs": 18,
     "issuesCreated": 40,
     "issuesAssigned": 23,
-    "reviewsGiven": 77
+    "reviewsGiven": 78
   },
   "items": [
     {
@@ -405,9 +405,7 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Related to #3838. The base includes #3774.\nRecording spans currently clone separate scope and provider Arcs. This change puts the scope and provider in a single Arc<SdkTracerInner>, so recording spans update one reference count when they are created and dropped.\nNon-recording spans use a detached sc",
-      "labels": [
-        "Stale"
-      ],
+      "labels": [],
       "commentCount": 4
     },
     {
@@ -459,9 +457,7 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Fixes #2819\nChanges\nAdds a valuable feature to opentelemetry-appender-tracing. With it enabled (and --cfg tracing_unstable), fields recorded via valuable end up as proper Map/ListAny attributes instead of a Debug string. Works for event fields and span attributes.\n#[derive(Valuable)]\nstruct User { i",
-      "labels": [
-        "Stale"
-      ],
+      "labels": [],
       "commentCount": 10
     },
     {
@@ -1114,9 +1110,7 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Calling force_flush() or shutdown() inside a spawned Tokio task can hang when no worker is available to run the processor.\nThis documents how to use spawn_blocking for these calls and adds a single-worker test verifying that flush and shutdown export the queued spans.",
-      "labels": [
-        "Stale"
-      ],
+      "labels": [],
       "commentCount": 9
     },
     {
@@ -2773,6 +2767,29 @@
       "commentCount": 5
     },
     {
+      "id": "PR_kwDOBAsbdc8AAAABDfT3zw",
+      "category": "reviewsGiven",
+      "type": "pr",
+      "title": "rt: add `EventLoop` and `LocalEventLoop` driven by a host event loop",
+      "repo": "tokio-rs/tokio",
+      "url": "https://github.com/tokio-rs/tokio/pull/8479",
+      "state": "OPEN",
+      "createdAt": "2026-09-14T17:38:02Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "body": "Motivation\nThis adds an event loop form of the current_thread runtime that exposes what a host needs to integrate with its own event loop.\nThis is needed for any programs embedded when an event loop already owns the thread, for example libuv in a Node.js addon, KJ, a GUI toolkit, a JavaScript host u",
+      "labels": [
+        "C-enhancement",
+        "A-tokio",
+        "M-runtime",
+        "S-waiting-on-review",
+        "T-wasm",
+        "R-loom-time-driver",
+        "R-loom-current-thread"
+      ],
+      "commentCount": 22
+    },
+    {
       "id": "PR_kwDONpzSS88AAAABDcvsYA",
       "category": "reviewsGiven",
       "type": "pr",
@@ -4348,7 +4365,7 @@
         "A-windows",
         "E-needs-mcve"
       ],
-      "commentCount": 43
+      "commentCount": 44
     },
     {
       "id": "PR_kwDOTd-p_c72VG0T",
