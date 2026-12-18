@@ -1,14 +1,36 @@
 {
-  "last_updated": "2026-12-17T12:37:26.295Z",
+  "last_updated": "2026-12-18T12:12:41.602Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 90,
     "openPRs": 18,
     "issuesCreated": 40,
     "issuesAssigned": 23,
-    "reviewsGiven": 78
+    "reviewsGiven": 79
   },
   "items": [
+    {
+      "id": "PR_kwDOBAsbdc8AAAABXzjhlg",
+      "category": "reviewsGiven",
+      "type": "pr",
+      "title": "rt: preserve deferred wakes when a current-thread poll hook panics",
+      "repo": "tokio-rs/tokio",
+      "url": "https://github.com/tokio-rs/tokio/pull/8926",
+      "state": "OPEN",
+      "createdAt": "2026-12-17T18:02:24Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "body": "If on_after_task_poll panics just after a task calls yield_now(), unwinding drops the scheduler context and the task’s deferred waker. Even if the caller catches the panic, the next block_on can wait forever for that task.\nThis keeps the deferred queue with the scheduler core between calls to block_",
+      "labels": [
+        "C-bug",
+        "A-tokio",
+        "M-runtime",
+        "S-waiting-on-review",
+        "R-loom-current-thread",
+        "R-loom-multi-thread"
+      ],
+      "commentCount": 1
+    },
     {
       "id": "PR_kwDOBAsbdc8AAAABUGTCKA",
       "category": "reviewsGiven",
@@ -406,7 +428,7 @@
       "closedAt": null,
       "body": "Related to #3838. The base includes #3774.\nRecording spans currently clone separate scope and provider Arcs. This change puts the scope and provider in a single Arc<SdkTracerInner>, so recording spans update one reference count when they are created and dropped.\nNon-recording spans use a detached sc",
       "labels": [],
-      "commentCount": 4
+      "commentCount": 5
     },
     {
       "id": "PR_kwDOAr8sRM8AAAABNgMvyA",
@@ -1925,7 +1947,7 @@
         "performance",
         "Stale"
       ],
-      "commentCount": 9
+      "commentCount": 10
     },
     {
       "id": "PR_kwDODS0WD88AAAABGj0L-g",
@@ -2787,7 +2809,7 @@
         "R-loom-time-driver",
         "R-loom-current-thread"
       ],
-      "commentCount": 22
+      "commentCount": 23
     },
     {
       "id": "PR_kwDONpzSS88AAAABDcvsYA",
