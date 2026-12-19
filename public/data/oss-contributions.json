@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T12:12:41.602Z",
+  "last_updated": "2026-12-19T11:39:40.423Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 90,
@@ -16,16 +16,15 @@
       "title": "rt: preserve deferred wakes when a current-thread poll hook panics",
       "repo": "tokio-rs/tokio",
       "url": "https://github.com/tokio-rs/tokio/pull/8926",
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-12-17T18:02:24Z",
-      "mergedAt": null,
-      "closedAt": null,
+      "mergedAt": "2026-12-18T21:34:29Z",
+      "closedAt": "2026-12-18T21:34:29Z",
       "body": "If on_after_task_poll panics just after a task calls yield_now(), unwinding drops the scheduler context and the task’s deferred waker. Even if the caller catches the panic, the next block_on can wait forever for that task.\nThis keeps the deferred queue with the scheduler core between calls to block_",
       "labels": [
         "C-bug",
         "A-tokio",
         "M-runtime",
-        "S-waiting-on-review",
         "R-loom-current-thread",
         "R-loom-multi-thread"
       ],
@@ -1163,10 +1162,10 @@
       "title": "time: wake driver after manual clock changes",
       "repo": "tokio-rs/tokio",
       "url": "https://github.com/tokio-rs/tokio/pull/8699",
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-10-22T08:16:41Z",
-      "mergedAt": null,
-      "closedAt": null,
+      "mergedAt": "2026-12-19T10:24:27Z",
+      "closedAt": "2026-12-19T10:24:27Z",
       "body": "Summary\nWhile a spawn_blocking task inhibits auto-advance, the driver parks for the timer's remaining time in real time. time::advance() changes the clock without waking it, so the timer fires only when that real timeout expires. Thus, wake the driver after advance() and pause() through unpark_timer",
       "labels": [
         "C-bug",
@@ -1478,10 +1477,10 @@
       "title": "fs: wait for in-flight op before reporting write error",
       "repo": "tokio-rs/tokio",
       "url": "https://github.com/tokio-rs/tokio/pull/8642",
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-10-13T19:58:53Z",
-      "mergedAt": null,
-      "closedAt": null,
+      "mergedAt": "2026-12-19T10:34:07Z",
+      "closedAt": "2026-12-19T10:34:07Z",
       "body": "When a background write fails and a later read or seek is cancelled (for example by select! or a timeout), File keeps the saved write error while that read or seek is still in flight. Waiting for in-flight operations then returns the saved error without actually waiting, so set_len reaches unreachab",
       "labels": [
         "C-bug",
@@ -1944,8 +1943,7 @@
       "closedAt": null,
       "body": "This follows up on #3774.\nSpanRef::is_recording() currently takes a lock even when the span was non-recording when it entered the context. This caches the initial recording state so those checks can return early without acquiring the mutex.\nSpans that started out recording still check their current ",
       "labels": [
-        "performance",
-        "Stale"
+        "performance"
       ],
       "commentCount": 10
     },
@@ -2795,21 +2793,20 @@
       "title": "rt: add `EventLoop` and `LocalEventLoop` driven by a host event loop",
       "repo": "tokio-rs/tokio",
       "url": "https://github.com/tokio-rs/tokio/pull/8479",
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-09-14T17:38:02Z",
-      "mergedAt": null,
-      "closedAt": null,
+      "mergedAt": "2026-12-19T09:54:06Z",
+      "closedAt": "2026-12-19T09:54:06Z",
       "body": "Motivation\nThis adds an event loop form of the current_thread runtime that exposes what a host needs to integrate with its own event loop.\nThis is needed for any programs embedded when an event loop already owns the thread, for example libuv in a Node.js addon, KJ, a GUI toolkit, a JavaScript host u",
       "labels": [
         "C-enhancement",
         "A-tokio",
         "M-runtime",
-        "S-waiting-on-review",
         "T-wasm",
         "R-loom-time-driver",
         "R-loom-current-thread"
       ],
-      "commentCount": 23
+      "commentCount": 24
     },
     {
       "id": "PR_kwDONpzSS88AAAABDcvsYA",
