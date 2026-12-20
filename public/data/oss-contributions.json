@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T11:39:40.423Z",
+  "last_updated": "2026-12-20T11:47:46.415Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 90,
@@ -504,20 +504,19 @@
       "id": "PR_kwDOBAsbdc8AAAABL4SlPg",
       "category": "reviewsGiven",
       "type": "pr",
-      "title": "docs(net): note `connect`/`accept` do not enable `TCP_NODELAY`",
+      "title": "net: document that `connect`/`accept` does not enable `TCP_NODELAY`",
       "repo": "tokio-rs/tokio",
       "url": "https://github.com/tokio-rs/tokio/pull/8746",
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-10-30T23:06:00Z",
-      "mergedAt": null,
-      "closedAt": null,
+      "mergedAt": "2026-12-19T22:14:36Z",
+      "closedAt": "2026-12-19T22:14:37Z",
       "body": "Nagle's algorithm remains enabled by default, which is a common latency pitfall for both TcpStream::connect and TcpListener::accept.",
       "labels": [
         "T-docs",
         "C-maintenance",
         "A-tokio",
-        "M-net",
-        "S-waiting-on-review"
+        "M-net"
       ],
       "commentCount": 0
     },
@@ -1171,7 +1170,6 @@
         "C-bug",
         "A-tokio",
         "M-time",
-        "S-waiting-on-review",
         "R-loom-time-driver"
       ],
       "commentCount": 6
@@ -1486,8 +1484,7 @@
         "C-bug",
         "A-tokio",
         "M-fs",
-        "I-crash",
-        "S-waiting-on-review"
+        "I-crash"
       ],
       "commentCount": 0
     },
