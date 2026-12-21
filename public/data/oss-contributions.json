@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-20T11:47:46.415Z",
+  "last_updated": "2026-12-21T14:35:06.253Z",
   "username": "darkraider01",
   "summary": {
-    "mergedPRs": 90,
-    "openPRs": 18,
+    "mergedPRs": 91,
+    "openPRs": 17,
     "issuesCreated": 40,
     "issuesAssigned": 23,
     "reviewsGiven": 79
@@ -399,20 +399,18 @@
     },
     {
       "id": "PR_kwDOAr8sRM8AAAABNjUngA",
-      "category": "openPRs",
+      "category": "mergedPRs",
       "type": "pr",
       "title": "Expand incoming argfiles in cargo-miri",
       "repo": "rust-lang/miri",
       "url": "https://github.com/rust-lang/miri/pull/5587",
-      "state": "OPEN",
+      "state": "MERGED",
       "createdAt": "2026-11-07T18:00:28Z",
-      "mergedAt": null,
-      "closedAt": null,
+      "mergedAt": "2026-12-20T16:10:08Z",
+      "closedAt": "2026-12-20T16:10:08Z",
       "body": "Part of #5234.\nThis is the second step of the proposed plan. It expands incoming argfiles before cargo-miri inspects compiler and rustdoc arguments, allowing those arguments to be preserved for the later Miri invocation after Cargo removes its temporary argfile.\nOne case I'm unsure about is literal ",
-      "labels": [
-        "S-waiting-on-review"
-      ],
-      "commentCount": 1
+      "labels": [],
+      "commentCount": 3
     },
     {
       "id": "PR_kwDODS0WD88AAAABNggzrA",
@@ -1632,7 +1630,7 @@
       "labels": [
         "bug"
       ],
-      "commentCount": 0
+      "commentCount": 1
     },
     {
       "id": "PR_kwDODS0WD88AAAABHj9dpw",
@@ -2872,7 +2870,7 @@
       "labels": [
         "scope:fix"
       ],
-      "commentCount": 4
+      "commentCount": 5
     },
     {
       "id": "PR_kwDONpzSS88AAAABDPGpTg",
@@ -4381,7 +4379,7 @@
         "A-windows",
         "E-needs-mcve"
       ],
-      "commentCount": 44
+      "commentCount": 45
     },
     {
       "id": "PR_kwDOTd-p_c72VG0T",
