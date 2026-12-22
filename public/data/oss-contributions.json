@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T14:35:06.253Z",
+  "last_updated": "2026-12-22T13:41:11.343Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 91,
@@ -3874,10 +3874,10 @@
       "title": "bug(tool/internal/instrument): generic receiver constraint recovery doesn't search other files of the same package, falls back to `any`",
       "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
       "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1171",
-      "state": "OPEN",
+      "state": "CLOSED",
       "createdAt": "2026-08-19T18:23:30Z",
       "mergedAt": null,
-      "closedAt": null,
+      "closedAt": "2026-12-21T15:10:22Z",
       "body": "Note: this is a known, self-flagged gap, not a new discovery. PR #1122 (fixes #1121) explicitly documented it in a \"Known limitation\" section and referenced \"the linked issue\" for the follow-up — but no such issue was ever filed, as far as I can find (searched findGenericTypeDecl, \"cross-file\", \"dif",
       "labels": [
         "bug",
@@ -3893,10 +3893,10 @@
       "title": "bug(tool/internal/instrument): generic receiver constraint recovery doesn't search other files of the same package, falls back to `any`",
       "repo": "open-telemetry/opentelemetry-go-compile-instrumentation",
       "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1171",
-      "state": "OPEN",
+      "state": "CLOSED",
       "createdAt": "2026-08-19T18:23:30Z",
       "mergedAt": null,
-      "closedAt": null,
+      "closedAt": "2026-12-21T15:10:22Z",
       "body": "Note: this is a known, self-flagged gap, not a new discovery. PR #1122 (fixes #1121) explicitly documented it in a \"Known limitation\" section and referenced \"the linked issue\" for the follow-up — but no such issue was ever filed, as far as I can find (searched findGenericTypeDecl, \"cross-file\", \"dif",
       "labels": [
         "bug",
