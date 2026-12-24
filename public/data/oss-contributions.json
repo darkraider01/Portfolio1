@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-23T13:19:27.885Z",
+  "last_updated": "2026-12-24T13:28:48.530Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 91,
-    "openPRs": 17,
+    "openPRs": 16,
     "issuesCreated": 40,
     "issuesAssigned": 23,
     "reviewsGiven": 79
@@ -1675,7 +1675,7 @@
       "closedAt": null,
       "body": "get_ctype_encoding() assumes locale names include an encoding suffix, so installed names such as en_IN are reported as ASCII. Resolve bare names using native locale data, share the environment lookup, and query nl_langinfo_l without switching the thread locale.\nSplit from #15139 as requested in revi",
       "labels": [],
-      "commentCount": 1
+      "commentCount": 2
     },
     {
       "id": "I_kwDOALTHTM8AAAABVyjzlQ",
@@ -1836,21 +1836,6 @@
       "body": "In single-byte locales (where MB_CUR_MAX == 1), characters should be counted as bytes for wc -m.\nPreviously, this was inferred by checking if the locale was named \"C\" or \"POSIX\", which does not match GNU semantics on platforms where the C locale resolves to UTF-8, nor does it handle other single-byt",
       "labels": [],
       "commentCount": 5
-    },
-    {
-      "id": "PR_kwDOALTHTM8AAAABG7q90A",
-      "category": "openPRs",
-      "type": "pr",
-      "title": "wc: fix character counts for malformed UTF-8 input",
-      "repo": "uutils/coreutils",
-      "url": "https://github.com/uutils/coreutils/pull/15139",
-      "state": "OPEN",
-      "createdAt": "2026-10-06T14:28:11Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "body": "The fast path for wc -m and wc -cm can count invalid or incomplete UTF-8 sequences as characters. This adds validation in UTF-8 locales and handles characters split across reads.\nIt also skips complete ASCII blocks before validation to avoid scanning those bytes again. Regression tests cover malform",
-      "labels": [],
-      "commentCount": 9
     },
     {
       "id": "PR_kwDODS0WD88AAAABG5FiBA",
