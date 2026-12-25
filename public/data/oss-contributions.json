@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T13:28:48.530Z",
+  "last_updated": "2026-12-25T13:18:05.984Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 91,
@@ -344,8 +344,10 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Changes\nOn wasm64 the code falls back to SystemTime::now(), which panics in the browser with \"time not implemented on this platform\". It now uses the browser clock on every wasm target, and the js-sys dependency follows.\nwasm32 and native builds behave exactly as before.\nTesting\nwasm64 is a tier 3 t",
-      "labels": [],
-      "commentCount": 8
+      "labels": [
+        "Stale"
+      ],
+      "commentCount": 10
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABN4QkXw",
@@ -3186,6 +3188,7 @@
       "closedAt": null,
       "body": "Is your feature request related to a problem? Please describe.\nRight now the only way to see what otelc will inject into a file is to run a real build and dig through the toolexec temp/build output afterward. There's no way to check upfront whether a given file will be instrumented, or what would ac",
       "labels": [
+        "available",
         "scope:feat",
         "effort:high",
         "feature-parity"
@@ -4364,7 +4367,7 @@
         "A-windows",
         "E-needs-mcve"
       ],
-      "commentCount": 45
+      "commentCount": 47
     },
     {
       "id": "PR_kwDOTd-p_c72VG0T",
