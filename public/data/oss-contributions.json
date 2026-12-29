@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T15:52:01.277Z",
+  "last_updated": "2026-12-29T14:42:59.590Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 91,
@@ -1383,8 +1383,10 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Fixes #2505\nDesign discussion issue (if applicable): #2505\nChanges\nRe-adds MetricProducer to opentelemetry_sdk, behind a new experimental_metrics_producer feature. It was removed in #2105 only to keep the scope of the Metrics SDK stable release small. In #2505, @cijothomas said there are no blockers",
-      "labels": [],
-      "commentCount": 5
+      "labels": [
+        "Stale"
+      ],
+      "commentCount": 6
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABJJo8Xw",
@@ -1644,8 +1646,10 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Fixes #1986\nChanges\nThis PR continues #2103 by @lalitb. That PR was closed because it had no activity. The first commit is #2103, squashed and rebased onto main, with @lalitb as the author. The second commit fixes the review comments from #2103. The later comments clean up the tests a bit to keep th",
-      "labels": [],
-      "commentCount": 13
+      "labels": [
+        "Stale"
+      ],
+      "commentCount": 14
     },
     {
       "id": "PR_kwDOALTHTM8AAAABHax8AQ",
