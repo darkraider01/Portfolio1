@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T13:51:03.078Z",
+  "last_updated": "2026-12-31T14:03:13.720Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 91,
@@ -109,7 +109,7 @@
         "S-waiting-on-review",
         "R-loom-sync"
       ],
-      "commentCount": 3
+      "commentCount": 4
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABP9GGBw",
@@ -307,9 +307,7 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Fixes #1285\nChanges\nOTLP's generated tonic clients support message size limits, but exporter users cannot configure them. Add with_max_encoding_message_size and with_max_decoding_message_size to WithTonicConfig for trace, metric, and log exporters, including exporters built with a custom channel.\nBo",
-      "labels": [
-        "Stale"
-      ],
+      "labels": [],
       "commentCount": 4
     },
     {
@@ -1434,21 +1432,18 @@
       "id": "PR_kwDOBAsbdc8AAAABJItD0w",
       "category": "reviewsGiven",
       "type": "pr",
-      "title": "sync: build `io-uring` without the `sync` feature",
+      "title": "ci: check `io-uring` with only `rt` and `fs`",
       "repo": "tokio-rs/tokio",
       "url": "https://github.com/tokio-rs/tokio/pull/8653",
       "state": "OPEN",
       "createdAt": "2026-10-18T09:46:17Z",
       "mergedAt": null,
       "closedAt": null,
-      "body": "Since #7850, the io-uring driver stores its probe in sync::OnceCell, which only exists with the sync feature, so building with rt, fs and io-uring but without sync fails on Linux. Thus, make OnceCell available inside the crate under cfg_io_uring!, the same way fs gets Mutex without sync. Also check ",
+      "body": "The --depth 2 feature powerset never combines rt, fs and io-uring, so CI didn't notice that this build was broken without sync until #8757 fixed it. This checks that combination on its own",
       "labels": [
-        "C-bug",
-        "A-tokio",
-        "M-sync",
+        "C-maintenance",
         "S-waiting-on-review",
         "A-ci",
-        "R-loom-sync",
         "T-io-uring"
       ],
       "commentCount": 1
@@ -4382,7 +4377,7 @@
       "closedAt": null,
       "body": "Updates #3442\nChanges\n\nAdded Serialize/Deserialization for NaN,Infinity,-Infinity to the following metrics fields:\n\n\n\n\nSource\nField\nType\n\n\n\n\nHistogramDataPoint\nsum, min, max\nOption<f64>\n\n\nHistogramDataPoint\nexplicit_bounds\nVec<f64>\n\n\nExponentialHistogramDataPoint\nsum, min, max\nOption<f64>\n\n\nExponent",
       "labels": [],
-      "commentCount": 16
+      "commentCount": 17
     },
     {
       "id": "I_kwDODS0WD87GEHPF",
