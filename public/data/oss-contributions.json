@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-31T14:03:13.720Z",
+  "last_updated": "2027-01-01T14:41:45.512Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 91,
-    "openPRs": 15,
+    "openPRs": 16,
     "issuesCreated": 40,
     "issuesAssigned": 23,
     "reviewsGiven": 79
@@ -308,7 +308,7 @@
       "closedAt": null,
       "body": "Fixes #1285\nChanges\nOTLP's generated tonic clients support message size limits, but exporter users cannot configure them. Add with_max_encoding_message_size and with_max_decoding_message_size to WithTonicConfig for trace, metric, and log exporters, including exporters built with a custom channel.\nBo",
       "labels": [],
-      "commentCount": 4
+      "commentCount": 5
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABN-8cpA",
@@ -422,8 +422,10 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Related to #3838. The base includes #3774.\nRecording spans currently clone separate scope and provider Arcs. This change puts the scope and provider in a single Arc<SdkTracerInner>, so recording spans update one reference count when they are created and dropped.\nNon-recording spans use a detached sc",
-      "labels": [],
-      "commentCount": 5
+      "labels": [
+        "Stale"
+      ],
+      "commentCount": 6
     },
     {
       "id": "PR_kwDOAr8sRM8AAAABNgMvyA",
@@ -474,8 +476,10 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Fixes #2819\nChanges\nAdds a valuable feature to opentelemetry-appender-tracing. With it enabled (and --cfg tracing_unstable), fields recorded via valuable end up as proper Map/ListAny attributes instead of a Debug string. Works for event fields and span attributes.\n#[derive(Valuable)]\nstruct User { i",
-      "labels": [],
-      "commentCount": 10
+      "labels": [
+        "Stale"
+      ],
+      "commentCount": 11
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABMGXp1w",
@@ -1127,7 +1131,7 @@
       "closedAt": null,
       "body": "Calling force_flush() or shutdown() inside a spawned Tokio task can hang when no worker is available to run the processor.\nThis documents how to use spawn_blocking for these calls and adds a single-worker test verifying that flush and shutdown export the queued spans.",
       "labels": [],
-      "commentCount": 9
+      "commentCount": 10
     },
     {
       "id": "PR_kwDOBAsbdc8AAAABJ-T0rg",
@@ -1835,6 +1839,21 @@
       "body": "In single-byte locales (where MB_CUR_MAX == 1), characters should be counted as bytes for wc -m.\nPreviously, this was inferred by checking if the locale was named \"C\" or \"POSIX\", which does not match GNU semantics on platforms where the C locale resolves to UTF-8, nor does it handle other single-byt",
       "labels": [],
       "commentCount": 5
+    },
+    {
+      "id": "PR_kwDOALTHTM8AAAABG7q90A",
+      "category": "openPRs",
+      "type": "pr",
+      "title": "wc: fix character counts for malformed UTF-8 input",
+      "repo": "uutils/coreutils",
+      "url": "https://github.com/uutils/coreutils/pull/15139",
+      "state": "OPEN",
+      "createdAt": "2026-10-06T14:28:11Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "body": "The fast path for wc -m and wc -cm can count invalid or incomplete UTF-8 sequences as characters. This adds validation in UTF-8 locales and handles characters split across reads.\nIt also skips complete ASCII blocks before validation to avoid scanning those bytes again. Regression tests cover malform",
+      "labels": [],
+      "commentCount": 10
     },
     {
       "id": "PR_kwDODS0WD88AAAABG5FiBA",
