@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T14:41:48.996Z",
+  "last_updated": "2027-01-02T13:14:42.347Z",
   "username": "darkraider01",
   "years": [
     {
@@ -8,6 +8,10 @@
       "days": [
         {
           "date": "2027-01-01",
+          "count": 0
+        },
+        {
+          "date": "2027-01-02",
           "count": 0
         }
       ]

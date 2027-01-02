@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T14:41:45.512Z",
+  "last_updated": "2027-01-02T13:14:38.133Z",
   "username": "darkraider01",
   "summary": {
     "mergedPRs": 91,
@@ -476,9 +476,7 @@
       "mergedAt": null,
       "closedAt": null,
       "body": "Fixes #2819\nChanges\nAdds a valuable feature to opentelemetry-appender-tracing. With it enabled (and --cfg tracing_unstable), fields recorded via valuable end up as proper Map/ListAny attributes instead of a Debug string. Works for event fields and span attributes.\n#[derive(Valuable)]\nstruct User { i",
-      "labels": [
-        "Stale"
-      ],
+      "labels": [],
       "commentCount": 11
     },
     {
@@ -1941,9 +1939,10 @@
       "closedAt": null,
       "body": "This follows up on #3774.\nSpanRef::is_recording() currently takes a lock even when the span was non-recording when it entered the context. This caches the initial recording state so those checks can return early without acquiring the mutex.\nSpans that started out recording still check their current ",
       "labels": [
-        "performance"
+        "performance",
+        "Stale"
       ],
-      "commentCount": 10
+      "commentCount": 11
     },
     {
       "id": "PR_kwDODS0WD88AAAABGj0L-g",
